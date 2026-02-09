@@ -1,0 +1,14 @@
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.exe
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.deps.json
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.runtimeconfig.json
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.dll
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.pdb
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfoInputs.cache
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfo.cs
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.csproj.CoreCompileInputs.cache
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.dll
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\refint\HelloWorldApp.dll
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.pdb
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.genruntimeconfig.cache
+C:\Users\nguye\.openclaw\workspace\HelloWorldByOpenClaw\HelloWorldApp\obj\Debug\net9.0\ref\HelloWorldApp.dll
